@@ -1,1 +1,1 @@
-this is the real footer
+All pages in this Wiki have been written by Jan Fiedler
